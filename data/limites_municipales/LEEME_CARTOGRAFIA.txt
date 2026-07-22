@@ -1,0 +1,14 @@
+COPIA AQUÍ LA CARTOGRAFÍA MUNICIPAL OFICIAL.
+
+Opción recomendada:
+municipios_colombia.geojson
+
+Opción Shapefile:
+municipios_colombia.shp
+municipios_colombia.shx
+municipios_colombia.dbf
+municipios_colombia.prj
+municipios_colombia.cpg (opcional)
+
+La aplicación no descarga cartografía automáticamente.
+

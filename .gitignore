@@ -1,0 +1,21 @@
+venv/
+__pycache__/
+*.pyc
+
+# Archivos de entrada y salida
+entrada/*.xls
+entrada/*.xlsx
+salida/*.xls
+salida/*.xlsx
+
+# Cartografía oficial local del DANE
+data/limites_municipales/*.geojson
+data/limites_municipales/*.json
+data/limites_municipales/*.shp
+data/limites_municipales/*.shx
+data/limites_municipales/*.dbf
+data/limites_municipales/*.prj
+data/limites_municipales/*.cpg
+data/limites_municipales/*.sbn
+data/limites_municipales/*.sbx
+data/limites_municipales/*.xml
